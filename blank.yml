@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>John von Neumann</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>John von Neumann</h1>
+  <p>O gênio por trás da computação moderna</p>
+</header>
+
+<nav>
+  <a href="#bio">Biografia</a>
+  <a href="#contrib">Contribuições</a>
+  <a href="#mapa">Mapa Mental</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#3d">3D</a>
+</nav>
+
+<section id="bio">
+  <h2>Biografia</h2>
+  <img src="assets/vonneumann.jpg" class="perfil">
+  <p>
+    John von Neumann foi um matemático húngaro-americano, considerado um dos maiores gênios do século XX...
+  </p>
+</section>
+
+<section id="contrib">
+  <h2>Principais Contribuições</h2>
+  <ul>
+    <li>Arquitetura de computadores</li>
+    <li>Teoria dos jogos</li>
+    <li>Mecânica quântica</li>
+    <li>Autômatos celulares</li>
+  </ul>
+</section>
+
+<section id="mapa">
+  <h2>Mapa Mental Interativo</h2>
+  <canvas id="mapCanvas"></canvas>
+</section>
+
+<section id="galeria">
+  <h2>Galeria</h2>
+  <div class="grid">
+    <img src="assets/obra1.jpg">
+    <img src="assets/obra1.jpg">
+    <img src="assets/obra1.jpg">
+  </div>
+</section>
+
+<section id="3d">
+  <h2>Visualização 3D</h2>
+  <div id="viewer"></div>
+</section>
+
+<footer>
+  <p>Projeto sobre John von Neumann</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
